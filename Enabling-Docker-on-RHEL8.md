@@ -33,6 +33,8 @@ Then, reboot.
 
 systemctl disable fapolicyd   <---- This was the solution to be able to get rid of the the pipeline permission error. fapolicyd is a Red Hat whitelisting application)
 
+docker images
 
+docker run -it <image-name>    (to test to be able to exec into an image with Docker)
 
 
