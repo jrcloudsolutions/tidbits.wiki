@@ -15,6 +15,24 @@ edit /etc/yum.repos.d and add module_hotfixes=1 to the [epel] section
 If the filterout message still exists use the --allowerasing switch
 sudo yum install docker-ce docker-ce-cli containerd.io docker-buildx-plugin docker-compose-plugin --allowerasing
 
+$groups
+
+$newgrp docker (restarts the group and adds the gitlab-runner user instead of rebooting?)
+
 If not created, manually crate the Docker group and add the user i.e. rodriguezj to the Docker group:
-sudo usemod -a -G docker gitlab-runner   (a reboot is needed after adding the gitlab-runner user to the docker group
+sudo usemod -a -G docker gitlab-runner   (a reboot is needed after adding the gitlab-runner user to the docker group)
+
+$systemctl status docker
+$systemctl start docker
+$systemctl enable docker   (automatically loads docker upon reboot)
+
+$sudo fips-mode-setup --check   (check to see if fips is enabled)
+$sudo fips-mode-setup --disable   (disables fips just in case there are any issues just for testing purposes)
+
+Then, reboot.
+
+systemctl disable fapolicyd   <---- This was the solution to be able to get rid of the the pipeline permission error. fapolicyd is a Red Hat whitelisting application)
+
+
+
 
