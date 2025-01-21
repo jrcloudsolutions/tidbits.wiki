@@ -36,12 +36,15 @@ sudo dnf install .....
                           psql   (shows the version of the postgresql.conf config file)
 6. We want the DB to be in /data volume
 
-/var/lib/pgsql/16/data/
+/var/lib/pgsql/16/data/   <===== 
+
 nano /var/lib/psql...  Then, update /data/repo
 
 Then, sudo systemctl stop postgressql-16, then start
 
 Change ownership sudo -R postgres:postgres /repo
+
+rsync -av /var/lib/pgsql/16/data/ /data/repo    (to sync the source directory to the target one. -av = verbose. This is a one-time command)
 
                       
 
