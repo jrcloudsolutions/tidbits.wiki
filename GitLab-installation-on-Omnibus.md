@@ -1,3 +1,6 @@
+https://docs.gitlab.com/ee/install/installation.html#7-database
+docs.gitlab.com/omnibus/installation/index.html
+
 Add the postgreSQL repo
 sudo dnf install .....
 
@@ -46,8 +49,10 @@ Change ownership sudo -R postgres:postgres /repo
 
 rsync -av /var/lib/pgsql/16/data/ /data/repo    (to sync the source directory to the target one. -av = verbose. This is a one-time command)
 
-                      
+                   
+Once the DB is configured, then create a database user for GitLab:
 
+sudo adduser --system git   (need to add the git linux user first)
+sudo -u postgres psql -d template1 -c "CREATE USER git CREATEDB;"
 
-
-
+sudo -u postgres psql -d template1 -c "CREATE EXTENSION IF NOT EXISTS pg_trgm;"
