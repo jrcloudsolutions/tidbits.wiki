@@ -17,3 +17,5 @@ After downloading the .zip Sonarqube installation package, then edit the "sonar"
 Then, access the C:\ SQ installation folder, switch to \bin, and Windows subdirectory and run the sonarqube.bat file
 
 Access SQ by opening my browser on https://localhost/9000   - SQ uses port 9000
+
+For username/pwd use the "admin" default username and the default p/w.
