@@ -18,4 +18,4 @@ Then, access the C:\ SQ installation folder, switch to \bin, and Windows subdire
 
 Access SQ by opening my browser on https://localhost/9000   - SQ uses port 9000
 
-For username/pwd use the "admin" default username and the default p/w.
+For username/pwd use the "admin" default username and the default "admin" p/w.
