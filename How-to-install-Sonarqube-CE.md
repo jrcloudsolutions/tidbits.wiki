@@ -11,5 +11,7 @@ SonarQube CE has several requirements, including:
 7. Java Runtime (JRE): Version 17 or later for SonarQube for IDE language server 
 8. Hard drive performance: Excellent read and write performance 
 9. I/O scheduler: Use the deadline or NOOP scheduler instead of the CFQ scheduler
-'
+
 After downloading the .zip Sonarqube installation package, then edit the "sonar" config file in the "conf" folder to set the DB username/pwd, encryption, and SSL
+
+Then, access the C:\ SQ installation folder, switch to \bin, and Windows subdirectory and run the sonarqube.bat file
