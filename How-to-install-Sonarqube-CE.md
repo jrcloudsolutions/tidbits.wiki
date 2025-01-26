@@ -19,3 +19,7 @@ Then, access the C:\ SQ installation folder, switch to \bin, and Windows subdire
 Access SQ by opening my browser on https://localhost/9000   - SQ uses port 9000
 
 For username/pwd use the "admin" default username and the default "admin" p/w.
+
+It is recommended to configure the SonarQube Windows Service.
+
+For troubleshooting, access the installation directory, then under logs find the "sonar" and "web" log files to inspect.
