@@ -1,0 +1,13 @@
+It can be installed on any version of Windows and 64-bit architecture
+
+SonarQube CE has several requirements, including:
+ 
+1. Java: The SonarQube server requires Java version 17, and the scanners require Java version 11 or 17. 
+2. RAM: 16 GB of RAM 
+3. Cores: 8 cores to run multiple compute engine workers 
+4. Database: PostgreSQL or Microsoft SQL Server 
+5. Browser: Microsoft Internet Explorer 11, Microsoft Edge, Mozilla Firefox, or Google Chrome 
+6. Docker Engine: Version 20.10 or later 
+7. Java Runtime (JRE): Version 17 or later for SonarQube for IDE language server 
+8. Hard drive performance: Excellent read and write performance 
+9. I/O scheduler: Use the deadline or NOOP scheduler instead of the CFQ scheduler 
