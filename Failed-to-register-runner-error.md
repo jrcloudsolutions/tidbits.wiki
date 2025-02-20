@@ -1,0 +1,1 @@
+When getting the error "Failed to register runner" in the runner pod logs, it typically indicates that the helm chart contains the wrong glrt registration token.
