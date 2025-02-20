@@ -1,0 +1,1 @@
+In the GitLab Omnibus /trusted folder only include the intermediate and root cert associated with the object storage i.e. CA-74. Do not include the entire certificate chain with many certs
