@@ -1,5 +1,6 @@
 This upgrade process involved performing and documenting the upgrade process on an ADO Development environment. If no environment was available I would have cloned the VM environment to test the upgrade.
 
+Patch ADO Server 2022.2 to latest using <add Github link here>
 1. Ensure that there are good full VM backups and snapshots of the ADO APP VM
 2. Perform full DB backups of the MS SQL server
 3. Microsoft recommends performing a fresh upgrade i.e. deploying a new VM to install ADO APP 2025. An in-place upgrade where the current ADO server running the Server 2019 to Server 2025 was not recommended because 
